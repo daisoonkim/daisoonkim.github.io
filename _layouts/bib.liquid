@@ -230,6 +230,13 @@
           <a href="{{ entry.wppdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF (WP) </a>
         {% endif %}
       {% endif %}
+      {% if entry.conference %}
+        {% if entry.conference contains '://' %}
+          <a href="{{ entry.conference }}" class="btn btn-sm z-depth-0" role="button">PDF (WP) </a>
+        {% else %}
+          <a href="{{ entry.conference | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Conference Link </a>
+        {% endif %}
+      {% endif %}
       {% if entry.supp %}
         {% if entry.supp contains '://' %}
           <a href="{{ entry.supp }}" class="btn btn-sm z-depth-0" role="button">Appx</a>
