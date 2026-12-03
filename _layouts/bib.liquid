@@ -227,14 +227,14 @@
         {% if entry.wppdf contains '://' %}
           <a href="{{ entry.wppdf }}" class="btn btn-sm z-depth-0" role="button">PDF (WP) </a>
         {% else %}
-          <a href="{{ entry.wppdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF (WP) </a>
+          <a href="{{ entry.wppdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF (WP)</a>
         {% endif %}
       {% endif %}
       {% if entry.conference %}
         {% if entry.conference contains '://' %}
-          <a href="{{ entry.conference }}" class="btn btn-sm z-depth-0" role="button">PDF (WP) </a>
+          <a href="{{ entry.conference }}" class="btn btn-sm z-depth-0" role="button">Conference Link</a>
         {% else %}
-          <a href="{{ entry.conference | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Conference Link </a>
+          <a href="{{ entry.conference | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Conference Link</a>
         {% endif %}
       {% endif %}
       {% if entry.supp %}
