@@ -501,7 +501,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("https://drive.google.com/file/d/1isPILSPRJgI4W-YEr3EogKauHqYwe98S/view?usp=sharing", "_blank");
+          window.open("https://daisoonkim.github.io/assets/pdf/CV_DaisoonKim.pdf", "_blank");
         },
       },{
         id: 'social-email',
