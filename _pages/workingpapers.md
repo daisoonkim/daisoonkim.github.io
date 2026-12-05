@@ -2,7 +2,7 @@
 layout: page
 permalink: /workingpapers/
 title: WORKING PAPERS
-description: R&R in JMCB, EP
+description: R&R in JDE, EP, JMCB
 nav: false
 nav_order: 3
 ---
