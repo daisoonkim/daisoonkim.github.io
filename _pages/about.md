@@ -31,7 +31,7 @@ Email: [kim.daisoon.kr@gmail.com](mailto:kim.daisoon.kr@gmail.com) <br>
 Focus: International Finance, Macroeconomics, Geoeconomics
 
 <div style="margin-top:8px;">
-  <a href="https://drive.google.com/file/d/1isPILSPRJgI4W-YEr3EogKauHqYwe98S/view?usp=drive_link" class="cv-btn">Academic CV</a>
+  <a href="https://daisoonkim.github.io/assets/pdf/CV_DaisoonKim.pdf" class="cv-btn">Academic CV</a>
   <a href="/cv/" class="cv-btn">Resume</a>
 </div>
 
