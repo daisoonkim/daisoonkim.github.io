@@ -2,7 +2,8 @@
 layout: about
 title: HOME
 permalink: /
-subtitle: Pronounced as "Day-Soon"
+subtitle: Scholar, Andersen Institute for Finance and Economics <br>
+Assistant Professor, NC State University <i>(on leave, 2026–)</i>
 
 profile:
   align: right
@@ -24,8 +25,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Scholar, Andersen Institute for Finance and Economics <br>
-Assistant Professor, NC State University <i>(on leave, 2026–)</i>
 
 Email: [kim.daisoon.kr@gmail.com](mailto:kim.daisoon.kr@gmail.com) <br> 
 Focus: International Finance, Macroeconomics, Geoeconomics
