@@ -40,3 +40,10 @@
 @use "font-awesome/regular";
 
 @use "custom";
+
+
+@media (min-width: 576px) {
+  .profile-header-offset {
+    margin-top: -3.2rem !important;
+  }
+}
