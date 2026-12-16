@@ -269,23 +269,24 @@ h6 { font-size: 1rem; }
   .author {
     color: var(--global-theme-color);
     font-size: 0.9rem;
-    
+
     em,
     u {
       color: inherit;
     }
   }
-  
+
   .periodical {
-  font-style: normal;
-    
-    .journal-title {    
+    font-style: normal;
+
+    .journal-title {
       color: #3f51b5;
       font-style: normal;
-      
+
       .rr-status {
         color: var(--global-text-color); // Black in light mode, white in dark mode
         font-style: italic;
+      }
     }
   }
 }
