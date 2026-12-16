@@ -4,7 +4,7 @@ title: HOME
 permalink: /
 subtitle: |
   Scholar, Andersen Institute for Finance and Economics <br>
-  Assistant Professor, NC State University <i>(on leave, 2026–)</i>
+  Assistant Professor, NC State University <i>(on leave)</i>
 
 profile:
   align: right
