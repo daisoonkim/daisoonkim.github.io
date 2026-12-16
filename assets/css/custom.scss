@@ -263,3 +263,13 @@ h6 { font-size: 1rem; }
   color: var(--global-text-color) !important;
   opacity: 1 !important;
 }
+
+
+.publications ol.bibliography li .periodical {
+  font-style: normal;
+
+  .journal-title {
+    color: #d90000;
+    font-style: normal;
+  }
+}
