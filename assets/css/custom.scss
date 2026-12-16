@@ -163,11 +163,11 @@ h6 { font-size: 1rem; }
 
 /* Link color #1a73e8*/
 :root {
-  --global-theme-color: #3f51b5;
+  --global-theme-color: #635e5a;
 }
 
 [data-theme="dark"] {
-  --global-theme-color: #5aa9ff;
+  --global-theme-color: #b8b2ad;
 }
 
 /* About page links styled like coauthor links */
@@ -265,10 +265,17 @@ h6 { font-size: 1rem; }
 }
 
 
-.publications ol.bibliography li .periodical {
+.publications ol.bibliography li {
+  .author {
+    color: var(--global-theme-color);
+  }
+  
+  .periodical {
   font-style: normal;
-
-  .journal-title {
-    font-weight: 500;
+    
+    .journal-title {    
+      color: #3f51b5;
+      font-style: normal;
+    }
   }
 }
