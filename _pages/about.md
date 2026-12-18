@@ -33,6 +33,8 @@ Focus: International Finance, Macroeconomics, Geoeconomics
 <div style="margin-top:8px;">
   <a href="https://daisoonkim.github.io/assets/pdf/CV_DaisoonKim.pdf" class="cv-btn">Academic CV</a>
   <a href="/cv/" class="cv-btn">Resume</a>
+  <a href="https://anderseninstitute.org/daisoon-kim/" class="cv-btn">Andersen Website</a>
+  <a href="https://poole.ncsu.edu/people/daisoon-kim" class="cv-btn">NC State Website</a>
 </div>
 
 
@@ -42,8 +44,3 @@ Focus: International Finance, Macroeconomics, Geoeconomics
   <a href="https://www.linkedin.com/in/daisoonkim" class="cv-btn">LinkedIn</a>
 </div>
 
-
-<div style="margin-top:8px;">
-  <a href="https://anderseninstitute.org/daisoon-kim/" class="cv-btn">Andersen Website</a>
-  <a href="https://poole.ncsu.edu/people/daisoon-kim" class="cv-btn">NC State Website</a>
-</div>
